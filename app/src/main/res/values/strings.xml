@@ -6,6 +6,7 @@
     <string name="nama">Nama Siswa*</string>
     <string name="alamat">Alamat Siswa*</string>
     <string name="telpon">Telepon Siswa*</string>
+    <string name="nama1">Nama</string>
     <string name="required_field">* required fields</string>
     <string name="btn_submit">Submit</string>
     <string name="back">Kembali</string>
