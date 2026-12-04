@@ -7,6 +7,8 @@
     <string name="alamat">Alamat Siswa*</string>
     <string name="telpon">Telepon Siswa*</string>
     <string name="nama1">Nama</string>
+    <string name="alamat1">Alamat</string>
+    <string name="telpon1">Telepon</string>
     <string name="required_field">* required fields</string>
     <string name="btn_submit">Submit</string>
     <string name="back">Kembali</string>
