@@ -16,4 +16,5 @@
     <string name="attention">Perhatian</string>
     <string name="tanya">Apakah Anda yakin ingin menghapus data ini?</string>
     <string name="yes">Ya</string>
+    <string name="no">Tidak</string>
 </resources>
