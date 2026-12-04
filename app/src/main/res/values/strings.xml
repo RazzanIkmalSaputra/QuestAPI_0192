@@ -7,4 +7,7 @@
     <string name="required_field">* required fields</string>
     <string name="btn_submit">Submit</string>
     <string name="back">Kembali</string>
+    <string name="loading">Memuat data...</string>
+    <string name="gagal">Gagal memuat data</string>
+    <string name="retry">Coba Lagi</string>
 </resources>
